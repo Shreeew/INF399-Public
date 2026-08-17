@@ -1,0 +1,18 @@
+# Install a CUDA-matched torch/torchvision build first if you need GPU acceleration:
+# see https://pytorch.org/get-started/locally/
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+opencv-python
+numpy
+Pillow
+tqdm
+tensorboard
+optuna
+rasterio
+geopandas
+shapely
+affine
+pandas
+matplotlib
